@@ -253,64 +253,7 @@ function initLanguageSwitcher() {
 
 window.addEventListener("DOMContentLoaded", () => {
   initLanguageSwitcher();
-  initCircleCursor();
 });
 
-function initCircleCursor() {
-  const cursorImages = [
-    "Images/lego.png"
-  ];
 
-  const dotCount = 5;
-  const dots = [];
-  const positions = Array.from({ length: dotCount }, () => ({ x: window.innerWidth / 2, y: window.innerHeight / 2 }));
-  const target = { x: window.innerWidth / 2, y: window.innerHeight / 2 };
-
-  for (let i = 0; i < dotCount; i++) {
-    const dot = document.createElement("div");
-    dot.className = "circle";
-    dot.style.backgroundImage = `url(${cursorImages[0]})`;
-    dot.style.width = "30px";
-    dot.style.height = "30px";
-    dot.style.opacity = "1";
-    document.body.appendChild(dot);
-    dots.push(dot);
-  }
-
-  window.addEventListener("mousemove", (event) => {
-    target.x = event.clientX;
-    target.y = event.clientY;
-  });
-
-  window.addEventListener("resize", () => {
-    const x = window.innerWidth / 2;
-    const y = window.innerHeight / 2;
-    for (let pos of positions) {
-      pos.x = x;
-      pos.y = y;
-    }
-    target.x = x;
-    target.y = y;
-  });
-
-  function animate() {
-    let nextX = target.x;
-    let nextY = target.y;
-
-    dots.forEach((dot, index) => {
-      const speed = index === 0 ? 0.1 : 0.3;
-      positions[index].x += (nextX - positions[index].x) * speed;
-      positions[index].y += (nextY - positions[index].y) * speed;
-      dot.style.left = `${positions[index].x}px`;
-      dot.style.top = `${positions[index].y}px`;
-
-      nextX = positions[index].x;
-      nextY = positions[index].y;
-    });
-
-    requestAnimationFrame(animate);
-  }
-
-  animate();
-}
 

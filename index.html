@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Expo LEGO Jurassic World</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="Cursor.css" />
 </head>
 
 <body>
@@ -15,12 +16,16 @@
             <a href="https://www.thebrickman.com/"><img class="logotopbar2" src="Images/BM-logo-e1764302501386.png"></a>
         </div>
         <ul>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#galerie">Galerie</a></li>
-            <li><a href="#activites">Activités</a></li>
-            <li><a href="#infos">Infos</a></li>
-            <li><a href="#avis">Avis</a></li>
+            <li><a id="nav-experience" href="#experience">Experience</a></li>
+            <li><a id="nav-galerie" href="#galerie">Galerie</a></li>
+            <li><a id="nav-activites" href="#activites">Activités</a></li>
+            <li><a id="nav-infos" href="#infos">Infos</a></li>
+            <li><a id="nav-avis" href="#avis">Avis</a></li>
         </ul>
+        <div class="lang-switch">
+            <button id="lang-fr" class="lang-btn active" aria-label="Français">FR</button>
+            <button id="lang-en" class="lang-btn" aria-label="English">EN</button>
+        </div>
     </nav>
 
     <header class="hero">
@@ -36,84 +41,82 @@
 
             <div class="hero-cta">
                 <button id="btnTickets">Réserver</button>
-                <a href="#experience" class="ghost-btn">Découvrir</a>
+                <a id="btnDiscover" href="#experience" class="ghost-btn">Découvrir</a>
             </div>
-            <div class="badge">Paris - Montreuil Expo</div>
+            <div id="hero-badge" class="badge">Paris - Montreuil Expo</div>
         </div>
     </header>
 
     <section id="experience" class="section intro">
-        <h2>Un événement unique</h2>
-        <p>
-            Plus de 6 millions de briques LEGO, scènes emblématiques, dinosaures animés et installations immersives. Visite guidée, atelier interactif, zone photo et spectacle nocturne.
-            <p>Cette année 2027, The Brickman fait son grand retour à Paris Montreuil Expo pour une nouvelle exposition LEGO dédiée à l’univers Jurassic World !</p>
-        </p>
+        <h2 id="experience-title">Un événement unique</h2>
+        <p id="experience-text">Plus de 6 millions de briques LEGO, scènes emblématiques, dinosaures animés et installations immersives. Visite guidée, atelier interactif, zone photo et spectacle nocturne.</p>
+        <p id="experience-text2">Cette année 2027, The Brickman fait son grand retour à Paris Montreuil Expo pour une nouvelle exposition LEGO dédiée à l’univers Jurassic World !</p>
     </section>
 
     <section id="galerie" class="section features">
         <div class="card">
             <img src="Images/rex.webp" alt="Dino LEGO">
-            <h3>Animatronics</h3>
-            <p>Rencontrez des dinosaures qui bougent et rugissent.</p>
+            <h3 id="gallery-item-1-title">Animatronics</h3>
+            <p id="gallery-item-1-text">Rencontrez des dinosaures qui bougent et rugissent.</p>
         </div>
         <div class="card">
             <img src="Images/expo.jpg" alt="Parcours">
-            <h3>Parcours AR</h3>
-            <p>Explorez l’ile en réalité augmentée.</p>
+            <h3 id="gallery-item-2-title">Parcours VR</h3>
+            <p id="gallery-item-2-text">Explorez l’ile en réalité augmentée.</p>
         </div>
         <div class="card">
             <img src="Images/expoateliers.jpg" alt="Atelier">
-            <h3>Ateliers créatifs</h3>
-            <p>Créez votre propre dinosaure en briques.</p>
+            <h3 id="gallery-item-3-title">Ateliers créatifs</h3>
+            <p id="gallery-item-3-text">Créez votre propre dinosaure en briques.</p>
         </div>
     </section>
 
     <section id="activites" class="section activities">
-        <h2>Activités</h2>
+        <h2 id="activities-title">Activités</h2>
         <div class="grid">
             <div class="activity-card">
-                <h3>Expédition jurassique</h3>
-                <p>Partez à la découverte des dinosaures dans un parcours immersif.</p>
+                <h3 id="activity-1-title">Expédition jurassique</h3>
+                <p id="activity-1-text">Partez à la découverte des dinosaures dans un parcours immersif.</p>
             </div>
             <div class="activity-card">
-                <h3>Construction collaborative</h3>
-                <p>Créez ensemble des structures LEGO géantes.</p>
+                <h3 id="activity-2-title">Construction collaborative</h3>
+                <p id="activity-2-text">Créez ensemble des structures LEGO géantes.</p>
             </div>
             <div class="activity-card">
-                <h3>Chasse aux fossiles</h3>
-                <p>Trouvez et assemblez des fossiles virtuels.</p>
+                <h3 id="activity-3-title">Chasse aux fossiles</h3>
+                <p id="activity-3-text">Trouvez et assemblez des fossiles virtuels.</p>
             </div>
             <div class="activity-card">
-                <h3>Scénarios LEGO</h3>
-                <p>Recréez vos scènes préférées du film.</p>
+                <h3 id="activity-4-title">Scénarios LEGO</h3>
+                <p id="activity-4-text">Recréez vos scènes préférées du film.</p>
             </div>
         </div>
     </section>
 
     <section id="infos" class="section info">
-        <h2>Infos pratiques</h2>
+        <h2 id="infos-title">Infos pratiques</h2>
         <div class="grid">
             <div>
-                <h3>Date</h3>
-                <p>Janvier - Mai 2027</p>
+                <h3 id="info-date-title">Date</h3>
+                <p id="info-date-text">Janvier - Mai 2027</p>
             </div>
             <div>
-                <h3>Lieu</h3>
-                <p>Parc des Expositions de Montreuil</p>
+                <h3 id="info-location-title">Lieu</h3>
+                <p id="info-location-text">Parc des Expositions de Montreuil</p>
             </div>
             <div>
-                <h3>Durée</h3>
-                <p>1h - 2h selon activités</p>
+                <h3 id="info-duration-title">Durée</h3>
+                <p id="info-duration-text">1h - 2h selon activités</p>
             </div>
             <div>
-                <h3>Billetterie</h3>
-                <p>En ligne et sur place</p>
+                <h3 id="info-ticket-title">Billetterie</h3>
+                <p id="info-ticket-text">En ligne et sur place</p>
             </div>
         </div>
     </section>
 
     <section id="carousel" class="section carousel-section">
-        <h2>L'exposition de 2026</h2>
+        <h2 id="carousel-title">L'exposition de 2026</h2>
         <div class="carousel-container">
             <div class="carousel-slide">
                 <img src="Images/raptors1.jpg" alt="Image 1">
@@ -149,7 +152,7 @@
     </section>
 
     <section id="avis" class="section avis">
-        <h2>Avis</h2>
+        <h2 id="avis-title">Avis</h2>
         <div class="grid">
             <div class="avis-card">
                 <div class="stars">
@@ -159,7 +162,7 @@
                     <span class="star filled">★</span>
                     <span class="star filled">★</span>
                 </div>
-                <p>"Découvert grace à des proches, je reviendrais surement!"</p>
+                <p id="review-1">"Découvert grace à des proches, je reviendrais surement!"</p>
             </div>
             <div class="avis-card">
                 <div class="stars">
@@ -169,7 +172,7 @@
                     <span class="star filled">★</span>
                     <span class="star">★</span>
                 </div>
-                <p>"Super lieu, activités variées. Un régal pour les enfants!"</p>
+                <p id="review-2">"Super lieu, activités variées. Un régal pour les enfants!"</p>
             </div>
             <div class="avis-card">
                 <div class="stars">
@@ -179,7 +182,7 @@
                     <span class="star filled">★</span>
                     <span class="star filled">★</span>
                 </div>
-                <p>"Fantastique expérience, les dinosaures sont incroyables!"</p>
+                <p id="review-3">"Fantastique expérience, les dinosaures sont incroyables!"</p>
             </div>
             <div class="avis-card">
                 <div class="stars">
@@ -189,7 +192,7 @@
                     <span class="star filled">★</span>
                     <span class="star">★</span>
                 </div>
-                <p>"Très bien organisé, mais un peu cher."</p>
+                <p id="review-4">"Très bien organisé, mais un peu cher."</p>
             </div>
             <div class="avis-card">
                 <div class="stars">
@@ -199,7 +202,7 @@
                     <span class="star filled">★</span>
                     <span class="star filled">★</span>
                 </div>
-                <p>"Mes enfants ont adoré, on reviendra!"</p>
+                <p id="review-5">"Mes enfants ont adoré, on reviendra!"</p>
             </div>
             <div class="avis-card">
                 <div class="stars">
@@ -209,55 +212,58 @@
                     <span class="star filled">★</span>
                     <span class="star filled">★</span>
                 </div>
-                <p>"Expérience inoubliable, bravo à l'équipe!"</p>
+                <p id="review-6">"Expérience inoubliable, bravo à l'équipe!"</p>
             </div>
         </div>
     </section>
 
 
     <section class="participants">
-        <h2>Participants</h2>
+        <h2 id="participants-title">Participants</h2>
         <div class="participants-container">
             <div class="participant">
                 <div class="image-container">
                     <img src="Images/seev.webp" alt="Participant 1">
                 </div>
                 <p>SRILUXMANAN Seevaghan</p>
+                <p id="participant-role-1">Interviewer</p>
             </div>
             <div class="participant">
                 <div class="image-container">
                     <img src="Images/ravin.webp" alt="Participant 2">
                 </div>
                 <p>SHANMUGARAJAH RAVIN</p>
+                <p id="participant-role-2">Photographe</p>
             </div>
             <div class="participant">
                 <div class="image-container">
                     <img src="Images/jawed.webp" alt="Participant 3">
                 </div>
                 <p>DAR YAZID Jawed</p>
+                <p id="participant-role-3">Graphiste</p>
             </div>
             <div class="participant">
                 <div class="image-container">
                     <img src="Images/Lucas.png" alt="Participant 4">
                 </div>
                 <p>RENTE--PINTO Lucas</p>
+                <p id="participant-role-4">Web developer</p>
             </div>
             <div class="participant">
                 <div class="image-container">
                     <img src="Images/kandé.webp" alt="Participant 5">
                 </div>
                 <p>CISSOKO Kandé</p>
+                <p id="participant-role-5">Chef de projet</p>
             </div>
         </div>
     </section>
 
-
-
-
     <footer>
-        <pre>© 2027 Expo Jurassic World LEGO
+        <pre id="footer-text">© 2027 Expo Jurassic World LEGO
     </pre>
     </footer>
+
 
     <script src="script.js"></script>
 </body>

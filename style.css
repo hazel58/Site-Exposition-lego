@@ -4,7 +4,6 @@
     box-sizing: border-box;
     scrollbar-width: none;
     -ms-overflow-style: none;
-    cursor: none;
 }
 
 body {
@@ -73,6 +72,7 @@ body {
     border-radius: 4px;
     padding: 5px 10px;
     font-weight: 700;
+    cursor: pointer;
 }
 
 .lang-btn.active,

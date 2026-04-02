@@ -287,6 +287,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
   const followSpeed = 0.8; //vitesse de la trainnée
+  console.log("suivit");
 
   function animateTrails() {
     console.log("animate");

@@ -283,6 +283,8 @@ document.addEventListener("DOMContentLoaded", () => {
       mouseX = e.pageX;
       mouseY = e.pageY;
   });
+ 
+
 
 
 
@@ -299,6 +301,8 @@ document.addEventListener("DOMContentLoaded", () => {
       current.x += (target.x - current.x) * followSpeed;
       current.y += (target.y - current.y) * followSpeed;
       trail.style.transform = `translate(${current.x}px, ${current.y}px)`;
+      console.log(mouseX);
+      console.log(mouseY);
      });
 
     requestAnimationFrame(animateTrails);

@@ -535,7 +535,7 @@ footer {
 
 
 #cursor-trail {
-    position: fixed;
+    position: absolute;
     top: 0;
     left: 0;
     pointer-events: none;
@@ -543,7 +543,7 @@ footer {
 }
 
 .trail {
-    position: fixed;
+    position: absolute;
     width: 20px;
     height: 20px;
     background: url('Images/lego.png') center center/cover;
